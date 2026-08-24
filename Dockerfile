@@ -1,3 +1,3 @@
-FROM ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+FROM ghcr.io/aivis-project/aivisspeech-engine:latest
 
 EXPOSE 10101
