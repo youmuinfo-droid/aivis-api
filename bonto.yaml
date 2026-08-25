@@ -1,0 +1,4 @@
+image: ghcr.io/aivis-project/aivisspeech-engine:latest
+port: 8080
+env:
+  VV_PORT: 8080
